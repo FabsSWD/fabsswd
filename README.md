@@ -288,7 +288,7 @@ graph LR
 - 📖 Always learning new technologies and frameworks
 - 🥋 Martial arts discipline translates to coding discipline
 - 🚀 Passionate about mentoring new developers
-- 🎯 Goal: Become a PMP certified project manager by Q2 2026
+- 🎯 Goal: Travel to Japan during 2027!
 
 ---
 
